@@ -1,14 +1,28 @@
-version: "3.7"
-
 services:
 
-  app_proxy:
+app_proxy:
     environment:
       # The format here is: <app-id>_<docker-service-name>_1
-      APP_HOST: sparkles-hello-world_server_1
-      APP_PORT: 3000
-    
-  server:
-    image: getumbrel/community-app-store-hello-world:latest
+      APP_HOST: dmhomelab_dm-special-gluetun
+      APP_PORT: 9099
+gluetun:
+    image: qmcgaw/gluetun:latest
     user: "1000:1000"
-    init: true
+    container_name: special-gluetun
+    cap_add:
+      - NET_ADMIN
+    devices:
+      - /dev/net/tun:/dev/net/tun
+    sysctls:
+      - net.ipv6.conf.all.disable_ipv6=1
+      - net.ipv16.conf.default.disable_ipv6=1
+    environment:
+      - VPN_TYPE=wireguard
+      - SERVER_COUNTRIES=United States
+      - SERVER_CITIES=Phoenix
+      - FIREWALL_OUTBOUND_SUBNETS=10.21.0.0/16,192.168.0.0/24
+    ports:
+      - 8888:8888/tcp
+      - 8090:8090
+
+    restart: unless-stopped
