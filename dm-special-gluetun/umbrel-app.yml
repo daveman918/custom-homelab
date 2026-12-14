@@ -16,14 +16,12 @@ developer: daveman918
 website: https://github.com/daveman918
 submitter: daveman918
 submission: https://github.com/daveman918/dmhomelab/tree/master/dm-special-gluetun
-repo: https://github.com/getumbrel/umbrel-hello-world-app
-support: https://github.com/getumbrel/umbrel-hello-world-app/issues
+repo: https://github.com/daveman918/dmhomelab.git
+support: https://github.com/daveman918/dmhomelab.git/issues
 gallery:
-  - https://i.imgur.com/yyVG0Jb.jpeg
-  - https://i.imgur.com/yyVG0Jb.jpeg
-  - https://i.imgur.com/yyVG0Jb.jpeg
+
 releaseNotes: >-
-  Add what's new in the latest version of your app here.
+  This is the first prototype version
 dependencies: []
 path: ""
 defaultUsername: ""
