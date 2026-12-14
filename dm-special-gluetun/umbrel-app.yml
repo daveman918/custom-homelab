@@ -3,19 +3,19 @@ id: dm-special-gluetun
 name: Special Glutun VPN
 tagline: Very Specific Gluetun Instance to Support SABnzbd on Umbrel
 icon: https://svgur.com/i/mvA.svg
-category: Development
+category: networking
 version: "1.0.0"
-port: 4000
+port: 9099
 description: >-
-  Add your app's description here.
+  Custom Gluetun Experiment to see if a Special SABNabd Instance can go through it. 
+  This is set up for wireguard gluetun environment variables only. Be sure to set those in app settings. 
 
+  That is all for now
 
-  You can also add newlines!
-
-developer: Umbrel
-website: https://umbrel.com
-submitter: Umbrel
-submission: https://github.com/getumbrel/umbrel-hello-world-app
+developer: daveman918
+website: https://github.com/daveman918
+submitter: daveman918
+submission: https://github.com/daveman918/dmhomelab/tree/master/dm-special-gluetun
 repo: https://github.com/getumbrel/umbrel-hello-world-app
 support: https://github.com/getumbrel/umbrel-hello-world-app/issues
 gallery:
