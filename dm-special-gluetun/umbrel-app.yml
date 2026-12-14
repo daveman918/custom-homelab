@@ -1,7 +1,7 @@
 manifestVersion: 1
-id: sparkles-hello-world
-name: Hello World
-tagline: Replace this tagline with your app's tagline
+id: dm-special-gluetun
+name: Special Glutun VPN
+tagline: Very Specific Gluetun Instance to Support SABnzbd on Umbrel
 icon: https://svgur.com/i/mvA.svg
 category: Development
 version: "1.0.0"
