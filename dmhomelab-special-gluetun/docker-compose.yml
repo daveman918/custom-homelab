@@ -8,18 +8,12 @@ app_proxy:
 gluetun:
     image: qmcgaw/gluetun:latest
     user: "1000:1000"
-    container_name: special-gluetun
+    container_name: dmhomelab-special-gluetun
     cap_add:
       - NET_ADMIN
-    devices:
-      - /dev/net/tun:/dev/net/tun
-    sysctls:
-      - net.ipv6.conf.all.disable_ipv6=1
-      - net.ipv16.conf.default.disable_ipv6=1
     environment:
       - VPN_TYPE=wireguard
-      - SERVER_COUNTRIES=United States
-      - SERVER_CITIES=Phoenix
+      - TZ=America/Phoenix
       - FIREWALL_OUTBOUND_SUBNETS=10.21.0.0/16,192.168.0.0/24
     ports:
       - 8888:8888/tcp
