@@ -9,7 +9,6 @@ services:
 server:
     image: qmcgaw/gluetun:latest
     user: "1000:1000"
-    container_name: dmhomelab-special-gluetun
     cap_add:
       - NET_ADMIN
     environment:
