@@ -5,7 +5,8 @@ app_proxy:
       # The format here is: <app-id>_<docker-service-name>_1
       APP_HOST: dmhomelab-special-gluetun_1
       APP_PORT: 9099
-gluetun:
+      
+server:
     image: qmcgaw/gluetun:latest
     user: "1000:1000"
     container_name: dmhomelab-special-gluetun
