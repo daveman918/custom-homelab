@@ -9,16 +9,13 @@ port: 9099
 description: >-
   Custom Gluetun Experiment to see if a Special SABNabd Instance can go through it. 
   This is set up for wireguard gluetun environment variables only. Be sure to set those in app settings. 
-
   That is all for now
-
 developer: daveman918
 website: https://github.com/daveman918
 submitter: daveman918
 submission: https://github.com/daveman918/dmhomelab/tree/master/dmhomelab-special-gluetun
 repo: https://github.com/daveman918/dmhomelab.git
 support: https://github.com/daveman918/dmhomelab.git/issues
-
 releaseNotes: >-
   This is the first prototype version
 dependencies: []
