@@ -1,8 +1,8 @@
-services:
+version: "3.7"
 
-app_proxy:
+services:
+  app_proxy:
     environment:
-      # The format here is: <app-id>_<docker-service-name>_1
       APP_HOST: dmhomelab-special-gluetun_1
       APP_PORT: 9099
       
@@ -19,5 +19,4 @@ server:
     ports:
       - 8888:8888/tcp
       - 8090:8090
-
     restart: unless-stopped
