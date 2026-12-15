@@ -1,5 +1,7 @@
 manifestVersion: 1
 id: dmhomelab-special-gluetun
+storage:
+  dataRoot: data
 name: Special Glutun VPN
 tagline: Very Specific Gluetun Instance to Support SABnzbd on Umbrel
 icon: https://svgur.com/i/mvA.svg
