@@ -11,6 +11,8 @@ server:
     user: "1000:1000"
     cap_add:
       - NET_ADMIN
+    devices:
+      - /dev/net/tun:/dev/net/tun
     environment:
       - VPN_TYPE=wireguard
       - TZ=America/Phoenix
