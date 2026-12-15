@@ -1,5 +1,5 @@
 manifestVersion: 1
-id: dm-special-gluetun
+id: dmhomelab-special-gluetun
 name: Special Glutun VPN
 tagline: Very Specific Gluetun Instance to Support SABnzbd on Umbrel
 icon: https://svgur.com/i/mvA.svg
@@ -15,7 +15,7 @@ description: >-
 developer: daveman918
 website: https://github.com/daveman918
 submitter: daveman918
-submission: https://github.com/daveman918/dmhomelab/tree/master/dm-special-gluetun
+submission: https://github.com/daveman918/dmhomelab/tree/master/dmhomelab-special-gluetun
 repo: https://github.com/daveman918/dmhomelab.git
 support: https://github.com/daveman918/dmhomelab.git/issues
 gallery:
